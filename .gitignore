@@ -1,0 +1,15 @@
+# Built locally or packaged as private release assets
+/token-meter/bin/
+/Checks.exe
+/*.zip
+/tests/after/
+/tests/before/
+/tests/vector/
+**/__pycache__/
+*.pyc
+*.pdb
+*.log
+*.sqlite*
+*.jsonl
+*.tmp
+.vs/

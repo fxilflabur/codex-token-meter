@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "token-meter",
+  "version": "1.3.1",
+  "description": "在 Windows 的 Codex 输入框旁查看流式速度估算、有效速度、TTFT、上下文和缓存。",
+  "author": { "name": "Flabur" },
+  "keywords": ["codex", "tokens", "speed", "windows"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Token Meter",
+        "shortDescription": "在 Codex 输入框旁显示速度和用量",
+        "longDescription": "主聊天和侧边聊天分别显示流式速度估算。悬停可比较同一次响应的流式速度、含等待的有效速度和 TTFT，查看上下文构成、缓存及本轮用量。仅在本机处理，不调用模型。",
+        "developerName": "Flabur",
+        "category": "Developer Tools",
+        "capabilities": ["Read", "Interactive"],
+        "logo": "./assets/meter.svg",
+        "composerIcon": "./assets/meter.svg",
+        "defaultPrompt": ["显示输入框旁的 Token 速度", "查看当前会话的 Token 用量", "关闭 Token 速度显示"]
+      }
+    }
+  }
+}

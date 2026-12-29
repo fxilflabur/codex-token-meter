@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "token_meter": {
+      "type": "stdio",
+      "command": "./bin/TokenMeter.exe",
+      "args": ["--mcp"],
+      "cwd": "${PLUGIN_ROOT}"
+    }
+  }
+}
