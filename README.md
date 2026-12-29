@@ -8,10 +8,10 @@ Windows 本地 Codex 插件。打开有记录的 Codex 会话，把鼠标放在�
 
 ## 安装
 
-适用于 Windows x64，需安装 Codex Desktop、Codex CLI、PowerShell 7 和 .NET Framework 4.8。已登录本仓库的 GitHub 账号可用下面的命令获取源码并安装。首次安装时脚本会调用 Windows 自带的 C# 编译器。
+适用于 Windows x64，需安装 Codex Desktop、Codex CLI、PowerShell 7 和 .NET Framework 4.8。可用下面的命令获取源码并安装。首次安装时脚本会调用 Windows 自带的 C# 编译器。
 
 ```powershell
-gh repo clone fxilflabur/codex-token-meter
+git clone https://github.com/fxilflabur/codex-token-meter.git
 Set-Location -LiteralPath ./codex-token-meter
 ./install.ps1
 ```
@@ -108,6 +108,12 @@ codex plugin remove token-meter@local-personal
 ```
 
 卸载后个人市场仍可保留插件源供重装。彻底清理时只需移除个人市场中对应的 token-meter 条目与本插件目录，保留其他插件和市场配置。
+
+## 许可证
+
+Token Meter 采用 [MIT + No Capture License 1.1](LICENSE)（`LicenseRef-MITNC-1.1`），版权归 fxilflabur 所有。源码公开可读，许可包含针对特定主体和用途的限制，未获 OSI 开源认证。符合许可条件的使用者可以使用、修改、再分发和商用，分发时须保留完整许可证和版权声明。详见 [MITNC 上游说明](https://github.com/the-shop/mitnc/tree/v1.1)。
+
+第三方内容仍受各自许可约束，详见[第三方声明](token-meter/THIRD-PARTY-NOTICES.md)。
 
 ## 致谢
 
